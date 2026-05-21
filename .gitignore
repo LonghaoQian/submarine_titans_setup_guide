@@ -1,0 +1,18 @@
+# Windows artifacts
+Thumbs.db
+Desktop.ini
+~$*
+*.tmp
+*.log
+
+# VS Code settings
+.vscode/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Common editor/temp files
+*.swp
+*.swo
+.DS_Store
